@@ -681,3 +681,14 @@ locales = [
         "fr",
         "it"
     ]
+
+[[paths]]
+    reference = "en-US/subset/firefox_backup_opt_out_rollout_2026.ftl"
+    l10n = "{locale}/subset/firefox_backup_opt_out_rollout_2026.ftl"
+    locales = [
+        "de",
+        "en-CA",
+        "en-GB",
+        "fr",
+        "it"
+    ]

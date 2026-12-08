@@ -154,6 +154,18 @@
       "it"
     ]
   },
+  "firefox-backup-opt-out-rollout": {
+    "complete": false,
+    "file": "en-US/subset/firefox_backup_opt_out_rollout_2026.ftl",
+    "issue": "149",
+    "locales": [
+      "de",
+      "en-CA",
+      "en-GB",
+      "fr",
+      "it"
+    ]
+  },
   "first-run-onboarding-refresh": {
     "complete": true,
     "file": "en-US/subset/first_run_onboarding_refresh_2026.ftl",
