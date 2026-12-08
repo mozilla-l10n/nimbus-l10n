@@ -1,0 +1,28 @@
+{
+  "complete": false,
+  "complete_locales": [
+    "en-CA",
+    "en-GB",
+    "en-US"
+  ],
+  "translations": {
+    "en-US": {
+      "firefox-backup-opt-out-rollout-title": "Your browsing data is now backed up automatically",
+      "firefox-backup-opt-out-rollout-subtitle-1": "Firefox backs up your bookmarks and other data on this computer.",
+      "firefox-backup-opt-out-rollout-subtitle-2": "Passwords and payment methods aren’t included by default.",
+      "firefox-backup-opt-out-rollout-primary-button-label": "Manage backup"
+    },
+    "en-CA": {
+      "firefox-backup-opt-out-rollout-title": "Your browsing data is now backed up automatically",
+      "firefox-backup-opt-out-rollout-subtitle-1": "Firefox backs up your bookmarks and other data on this computer.",
+      "firefox-backup-opt-out-rollout-subtitle-2": "Passwords and payment methods aren’t included by default.",
+      "firefox-backup-opt-out-rollout-primary-button-label": "Manage backup"
+    },
+    "en-GB": {
+      "firefox-backup-opt-out-rollout-title": "Your browsing data is now backed up automatically",
+      "firefox-backup-opt-out-rollout-subtitle-1": "Firefox backs up your bookmarks and other data on this computer.",
+      "firefox-backup-opt-out-rollout-subtitle-2": "Passwords and payment methods aren’t included by default.",
+      "firefox-backup-opt-out-rollout-primary-button-label": "Manage backup"
+    }
+  }
+}
