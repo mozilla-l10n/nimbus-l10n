@@ -1,6 +1,7 @@
 {
   "complete": false,
   "complete_locales": [
+    "de",
     "en-CA",
     "en-GB",
     "en-US",
@@ -12,6 +13,12 @@
       "firefox-backup-opt-out-rollout-subtitle-1": "Firefox backs up your bookmarks and other data on this computer.",
       "firefox-backup-opt-out-rollout-subtitle-2": "Passwords and payment methods aren’t included by default.",
       "firefox-backup-opt-out-rollout-primary-button-label": "Manage backup"
+    },
+    "de": {
+      "firefox-backup-opt-out-rollout-title": "Ihre Surf-Daten werden jetzt automatisch gesichert",
+      "firefox-backup-opt-out-rollout-subtitle-1": "Firefox erstellt auf diesem Computer eine Sicherung Ihrer Lesezeichen und anderer Daten.",
+      "firefox-backup-opt-out-rollout-subtitle-2": "Passwörter und Zahlungsmethoden werden standardmäßig nicht einbezogen.",
+      "firefox-backup-opt-out-rollout-primary-button-label": "Datensicherung verwalten"
     },
     "en-CA": {
       "firefox-backup-opt-out-rollout-title": "Your browsing data is now backed up automatically",
