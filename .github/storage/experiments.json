@@ -155,7 +155,7 @@
     ]
   },
   "firefox-backup-opt-out-rollout": {
-    "complete": false,
+    "complete": true,
     "file": "en-US/subset/firefox_backup_opt_out_rollout_2026.ftl",
     "issue": "149",
     "locales": [
