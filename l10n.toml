@@ -692,3 +692,12 @@ locales = [
         "fr",
         "it"
     ]
+
+[[paths]]
+    reference = "en-US/subset/mcab_microsurvey_q1_2027_2026.ftl"
+    l10n = "{locale}/subset/mcab_microsurvey_q1_2027_2026.ftl"
+    locales = [
+        "de",
+        "en-CA",
+        "fr"
+    ]

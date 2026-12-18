@@ -259,6 +259,16 @@
       "fr"
     ]
   },
+  "mcab-microsurvey-q1-2027": {
+    "complete": false,
+    "file": "en-US/subset/mcab_microsurvey_q1_2027_2026.ftl",
+    "issue": "151",
+    "locales": [
+      "de",
+      "en-CA",
+      "fr"
+    ]
+  },
   "microsurvey-addons-csat-2024": {
     "complete": true,
     "file": "en-US/subset/microsurvey_addons_csat_2024_2024.ftl",
