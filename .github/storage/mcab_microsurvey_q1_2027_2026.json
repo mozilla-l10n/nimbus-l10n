@@ -1,0 +1,57 @@
+{
+  "complete": false,
+  "complete_locales": [
+    "en-CA",
+    "en-US"
+  ],
+  "translations": {
+    "en-US": {
+      "mcab-newtab-search-microsurvey-header": "Tell us about search in Firefox",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-question": "How satisfied are you with how search works on Firefox’s New tab (the box in the middle of the page you are on right now)?",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-very-dissatisfied": "Very dissatisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-dissatisfied": "Dissatisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-neutral": "Neither satisfied nor dissatisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-satisfied": "Satisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-very-satisfied": "Very satisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-not-applicable": "N/A - I don’t use it",
+      "mcab-newtab-search-microsurvey-next": "Next",
+      "mcab-newtab-search-microsurvey-privacy-notice": "Privacy notice",
+      "mcab-newtab-search-microsurvey-q2-comparison-question": "How does searching on the New tab compare to searching in the address bar (the box at the top of the browser where you may type URLs and search terms)?",
+      "mcab-newtab-search-microsurvey-q2-comparison-address-bar-much-better": "Address bar is much better",
+      "mcab-newtab-search-microsurvey-q2-comparison-address-bar-somewhat-better": "Address bar is somewhat better",
+      "mcab-newtab-search-microsurvey-q2-comparison-about-the-same": "About the same",
+      "mcab-newtab-search-microsurvey-q2-comparison-new-tab-somewhat-better": "New tab is somewhat better",
+      "mcab-newtab-search-microsurvey-q2-comparison-new-tab-much-better": "New tab is much better",
+      "mcab-newtab-search-microsurvey-q2-comparison-not-applicable": "N/A - I only use one of those",
+      "mcab-newtab-search-microsurvey-q3-suggestions-question": "What do you like or dislike about the suggestions that appear as you type in Firefox’s New tab search box? Is there anything you would add or change?",
+      "mcab-newtab-search-microsurvey-no-personal-info": "Note: Do not include personal information.",
+      "mcab-newtab-search-microsurvey-submit": "Submit",
+      "mcab-newtab-search-microsurvey-thank-you-title": "Thank you!",
+      "mcab-newtab-search-microsurvey-thank-you-body": "Thanks for sharing your feedback. It helps us make Firefox better."
+    },
+    "en-CA": {
+      "mcab-newtab-search-microsurvey-header": "Tell us about search in Firefox",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-question": "How satisfied are you with how search works on Firefox’s New tab (the box in the middle of the page you are on right now)?",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-very-dissatisfied": "Very dissatisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-dissatisfied": "Dissatisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-neutral": "Neither satisfied nor dissatisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-satisfied": "Satisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-very-satisfied": "Very satisfied",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-not-applicable": "N/A - I don’t use it",
+      "mcab-newtab-search-microsurvey-next": "Next",
+      "mcab-newtab-search-microsurvey-privacy-notice": "Privacy notice",
+      "mcab-newtab-search-microsurvey-q2-comparison-question": "How does searching on the New tab compare to searching in the address bar (the box at the top of the browser where you may type URLs and search terms)?",
+      "mcab-newtab-search-microsurvey-q2-comparison-address-bar-much-better": "Address bar is much better",
+      "mcab-newtab-search-microsurvey-q2-comparison-address-bar-somewhat-better": "Address bar is somewhat better",
+      "mcab-newtab-search-microsurvey-q2-comparison-about-the-same": "About the same",
+      "mcab-newtab-search-microsurvey-q2-comparison-new-tab-somewhat-better": "New tab is somewhat better",
+      "mcab-newtab-search-microsurvey-q2-comparison-new-tab-much-better": "New tab is much better",
+      "mcab-newtab-search-microsurvey-q2-comparison-not-applicable": "N/A - I only use one of those",
+      "mcab-newtab-search-microsurvey-q3-suggestions-question": "What do you like or dislike about the suggestions that appear as you type in Firefox’s New tab search box? Is there anything you would add or change?",
+      "mcab-newtab-search-microsurvey-no-personal-info": "Note: Do not include personal information.",
+      "mcab-newtab-search-microsurvey-submit": "Submit",
+      "mcab-newtab-search-microsurvey-thank-you-title": "Thank you!",
+      "mcab-newtab-search-microsurvey-thank-you-body": "Thanks for sharing your feedback. It helps us make Firefox better."
+    }
+  }
+}
