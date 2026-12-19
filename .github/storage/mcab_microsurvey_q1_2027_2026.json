@@ -1,6 +1,7 @@
 {
   "complete": false,
   "complete_locales": [
+    "de",
     "en-CA",
     "en-US"
   ],
@@ -28,6 +29,30 @@
       "mcab-newtab-search-microsurvey-submit": "Submit",
       "mcab-newtab-search-microsurvey-thank-you-title": "Thank you!",
       "mcab-newtab-search-microsurvey-thank-you-body": "Thanks for sharing your feedback. It helps us make Firefox better."
+    },
+    "de": {
+      "mcab-newtab-search-microsurvey-header": "Ihre Meinung zur Suche in Firefox",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-question": "Wie zufrieden sind Sie mit der Suche auf der Firefox-Seite „Neuer Tab“ (dem Suchfeld in der Mitte der Seite, die Sie gerade sehen)?",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-very-dissatisfied": "Sehr unzufrieden",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-dissatisfied": "Unzufrieden",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-neutral": "Weder zufrieden noch unzufrieden",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-satisfied": "Zufrieden",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-very-satisfied": "Sehr zufrieden",
+      "mcab-newtab-search-microsurvey-q1-satisfaction-not-applicable": "Nicht zutreffend – ich nutze sie nicht",
+      "mcab-newtab-search-microsurvey-next": "Weiter",
+      "mcab-newtab-search-microsurvey-privacy-notice": "Datenschutzerklärung",
+      "mcab-newtab-search-microsurvey-q2-comparison-question": "Wie bewerten Sie die Suche auf der Seite „Neuer Tab“ im Vergleich zur Suche über die Adressleiste (das Feld oben im Browser, in das Sie URLs und Suchbegriffe eingeben können)?",
+      "mcab-newtab-search-microsurvey-q2-comparison-address-bar-much-better": "Die Suche in der Adressleiste ist viel besser",
+      "mcab-newtab-search-microsurvey-q2-comparison-address-bar-somewhat-better": "Die Suche in der Adressleiste ist etwas besser",
+      "mcab-newtab-search-microsurvey-q2-comparison-about-the-same": "Ungefähr gleichwertig",
+      "mcab-newtab-search-microsurvey-q2-comparison-new-tab-somewhat-better": "Die Suche im neuen Tab ist etwas besser",
+      "mcab-newtab-search-microsurvey-q2-comparison-new-tab-much-better": "Die Suche im neuen Tab ist viel besser",
+      "mcab-newtab-search-microsurvey-q2-comparison-not-applicable": "Nicht zutreffend – ich nutze nur eine der beiden",
+      "mcab-newtab-search-microsurvey-q3-suggestions-question": "Was gefällt Ihnen an den Vorschlägen, die während der Eingabe in das Suchfeld auf der Firefox-Seite „Neuer Tab“ erscheinen, und was nicht? Was würden Sie ergänzen oder ändern?",
+      "mcab-newtab-search-microsurvey-no-personal-info": "Hinweis: Geben Sie keine personenbezogenen Daten an.",
+      "mcab-newtab-search-microsurvey-submit": "Absenden",
+      "mcab-newtab-search-microsurvey-thank-you-title": "Vielen Dank!",
+      "mcab-newtab-search-microsurvey-thank-you-body": "Vielen Dank für Ihr Feedback. Damit helfen Sie uns, Firefox weiter zu verbessern."
     },
     "en-CA": {
       "mcab-newtab-search-microsurvey-header": "Tell us about search in Firefox",
