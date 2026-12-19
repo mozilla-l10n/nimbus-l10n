@@ -26,7 +26,7 @@ mcab-newtab-search-microsurvey-next = Weiter
 # Link that opens the Firefox privacy notice.
 mcab-newtab-search-microsurvey-privacy-notice = Datenschutzerklärung
 # Survey question comparing search on the Firefox New Tab page with search in the address bar.
-mcab-newtab-search-microsurvey-q2-comparison-question = Wie unterscheidet sich die Suche auf der Seite „Neuer Tab“ von der Suche über die Adressleiste (das Feld oben im Browser, in das Sie URLs und Suchbegriffe eingeben können)?
+mcab-newtab-search-microsurvey-q2-comparison-question = Wie bewerten Sie die Suche auf der Seite „Neuer Tab“ im Vergleich zur Suche über die Adressleiste (das Feld oben im Browser, in das Sie URLs und Suchbegriffe eingeben können)?
 # Answer option for the survey question: “How does searching on the New tab compare to searching in the address bar (the box at the top of the browser where you may type URLs and search terms)?”
 mcab-newtab-search-microsurvey-q2-comparison-address-bar-much-better = Die Suche in der Adressleiste ist viel besser
 # Answer option for the survey question: “How does searching on the New tab compare to searching in the address bar (the box at the top of the browser where you may type URLs and search terms)?”
@@ -41,3 +41,11 @@ mcab-newtab-search-microsurvey-q2-comparison-new-tab-much-better = Die Suche im 
 mcab-newtab-search-microsurvey-q2-comparison-not-applicable = Nicht zutreffend – ich nutze nur eine der beiden
 # Open-ended survey question; the user answers in a text box.
 mcab-newtab-search-microsurvey-q3-suggestions-question = Was gefällt Ihnen an den Vorschlägen, die während der Eingabe in das Suchfeld auf der Firefox-Seite „Neuer Tab“ erscheinen, und was nicht? Was würden Sie ergänzen oder ändern?
+# Small note under the survey text box.
+mcab-newtab-search-microsurvey-no-personal-info = Hinweis: Geben Sie keine personenbezogenen Daten an.
+# Button that submits the survey.
+mcab-newtab-search-microsurvey-submit = Absenden
+# Heading shown after the survey is submitted.
+mcab-newtab-search-microsurvey-thank-you-title = Vielen Dank!
+# Shown after the survey is submitted.
+mcab-newtab-search-microsurvey-thank-you-body = Vielen Dank für Ihr Feedback. Damit helfen Sie uns, Firefox weiter zu verbessern.
